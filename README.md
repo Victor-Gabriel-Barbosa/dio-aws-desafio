@@ -46,3 +46,15 @@ Durante o laboratório, foi executada a automação de criação de usuários no
 ```bash
 bash scriptIAM.sh usuarios.csv
 ```
+
+---
+
+## Links Úteis
+
+* [Documentação Oficial do Amazon EC2](https://docs.aws.amazon.com/ec2/) — Guia completo de usuário, referência de API e tutoriais da AWS.
+* [Tipos de Instâncias AWS EC2](https://aws.amazon.com/pt/ec2/instance-types/) — Detalhamento técnico, especificações de hardware e casos de uso de cada família de instâncias.
+* [AWS EC2 Pricing & Free Tier](https://aws.amazon.com/pt/free/) — Informações sobre elegibilidade do nível gratuito e modelos de cobrança.
+* [Calculadora de preços da AWS](https://calculator.aws/#/) - Ferramenta para estimar e simular custos de serviços e instâncias AWS.
+* [Documentação da AWS CLI](https://docs.aws.amazon.com/cli/) — Guia de instalação, configuração de credenciais e referência de comandos de linha de comando.
+* [Boas Práticas de Segurança no AWS IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) — Diretrizes oficiais para gestão de identidades, acesso e princípio do menor privilégio.
+* [Plataforma DIO (Digital Innovation One)](https://www.dio.me/) — Plataforma de aprendizado onde o laboratório prático foi realizado.
