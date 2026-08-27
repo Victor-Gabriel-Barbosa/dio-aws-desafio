@@ -32,6 +32,21 @@ O objetivo principal é registrar as etapas de configuração, boas práticas de
 
 ---
 
+## Arquitetura de Referência
+
+O diagrama abaixo ilustra a arquitetura conceitual proposta para o ecossistema do laboratório, demonstrando a interação entre processamento, armazenamento e banco de dados na AWS:
+
+<p align="center">
+  <img src="images/arquitetur-ec2-ebs.drawio.png" alt="Arquitetura de Referência EC2, EBS e RDS" width="700">
+</p>
+
+**Visão Geral do Fluxo Proposto:**
+* **Envio e Origem:** O usuário (*Actor*) envia os dados para um volume de armazenamento de origem (**Amazon EBS**).
+* **Processamento:** A instância **Amazon EC2** atua como camada de processamento central.
+* **Persistência:** O fluxo prevê o direcionamento dos dados processados para um volume **EBS de destino** e a integração com banco de dados relacional via **Amazon RDS**.
+
+---
+
 ## Automação de Provisionamento no IAM (AWS CLI)
 
 Durante o laboratório, foi executada a automação de criação de usuários no AWS IAM em lote. O script em Shell (`scriptIAM.sh`) foi **disponibilizado pelo professor** e executado localmente utilizando o **AWS CLI** e um arquivo de dados (`usuarios.csv`).
