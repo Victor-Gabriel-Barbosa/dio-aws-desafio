@@ -15,6 +15,26 @@ O objetivo principal é registrar as etapas de configuração, boas práticas de
 * **Otimizadas para Memória (ex: `r5`):** Processamento de grandes conjuntos de dados em memória. Indicadas para bancos de dados de alta performance e caches em memória (Redis/Memcached).
 * **Otimizadas para Armazenamento (ex: `i3`):** Alto desempenho de leitura/escrita local (E/S sequencial). Indicadas para sistemas de arquivos distribuídos e data warehouses.
 
+### 2. Modelos de Cobrança / Opções de Compra
+* **Instâncias On-Demand (Sob Demanda):** Pagamento por hora ou segundo, sem compromisso de longo prazo. Ideal para workloads imprevisíveis ou de curta duração.
+* **Instâncias Reservadas (Reserved Instances - RIs):** Compromisso de 1 a 3 anos em troca de descontos significativos (até 72%) em relação ao On-Demand.
+* **Savings Plans:** Modelo flexível de desconto que oferece reduções de preço semelhantes às Instâncias Reservadas em troca de um compromisso de uso por hora (medido em $/hora).
+* **Instâncias Spot:** Uso de capacidade ociosa da AWS com até 90% de desconto. Podem ser interrompidas pela AWS com aviso prévio de 2 minutos.
+
+### 3. Armazenamento e Persistência
+* **EBS (Amazon Elastic Block Store):** Armazenamento em bloco persistente e de alto desempenho atrelado à instância (funciona como um disco rígido virtual).
+* **Instance Store (Armazenamento Efêmero):** Armazenamento em bloco temporário e de altíssima velocidade, fisicamente anexado ao servidor host. Os dados são perdidos quando a instância é parada ou terminada.
+* **AMI (Amazon Machine Image):** Modelo pré-configurado contendo o sistema operacional, servidor de aplicação e softwares necessários para inicializar uma instância rapidamente.
+
+### 4. Redes e Segurança
+* **Security Groups (Grupos de Segurança):** Firewall virtual que controla o tráfego de entrada (inbound) e saída (outbound) no nível da instância. Atua de forma com estado (*stateful*).
+* **KeyPair (Par de Chaves):** Utilizado para autenticação segura no acesso remoto à instância (SSH para Linux, RDP para Windows).
+* **Elastic IP (IP Elástico):** Endereço IPv4 público e estático projetado para arquiteturas dinâmicas, permitindo redirecionar o tráfego para outra instância em caso de falha.
+
+### 5. Escalabilidade e Alta Disponibilidade
+* **Auto Scaling Groups (ASG):** Garante que o número correto de instâncias EC2 esteja em execução para lidar com a carga da aplicação, aumentando ou diminuindo automaticamente a capacidade.
+* **ELB (Elastic Load Balancing):** Distribui automaticamente o tráfego de entrada entre várias instâncias EC2 em diferentes Zonas de Disponibilidade (AZs).
+
 ---
 
 ## Passo a Passo Prático
