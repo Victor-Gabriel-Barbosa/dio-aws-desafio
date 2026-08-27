@@ -73,3 +73,11 @@ bash scriptIAM.sh usuarios.csv
 * [Documentação da AWS CLI](https://docs.aws.amazon.com/cli/) — Guia de instalação, configuração de credenciais e referência de comandos de linha de comando.
 * [Boas Práticas de Segurança no AWS IAM](https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html) — Diretrizes oficiais para gestão de identidades, acesso e princípio do menor privilégio.
 * [Plataforma DIO (Digital Innovation One)](https://www.dio.me/) — Plataforma de aprendizado onde o laboratório prático foi realizado.
+
+---
+
+## Agradecimentos
+
+Projeto desenvolvido como parte do laboratório prático de **Gerenciamento de Instâncias AWS**, oferecido pela **[DIO (Digital Innovation One)](https://www.dio.me/)**. 
+
+Agradecimentos à equipe e instrutores da plataforma pelo conteúdo didático, materiais e desafios que serviram de base para o desenvolvimento e documentação deste repositório.
